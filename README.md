@@ -116,7 +116,7 @@ InCopilot/
 
 **👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — 更多作品、项目案例与开发手记；也欢迎到 [GitHub 个人主页](https://github.com/heaton35) 了解我。如果这个项目对你有帮助，欢迎 Star ⭐ 并到官网逛逛～
 
-📮 联系：[280147440@qq.com](mailto:280147440@qq.com)（商务合作 / 定制交流，一般 1-2 个工作日回复）
+📮 联系：[42292220@qq.com](mailto:42292220@qq.com)（商务合作 / 定制交流，一般 1-2 个工作日回复）
 
 ### 上游来源与致谢
 
@@ -205,7 +205,7 @@ Issues and PRs are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and o
 
 **👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — More projects, showcases and dev notes; see also my [GitHub profile](https://github.com/heaton35). If this project helps you, a Star ⭐ means a lot!
 
-📮 Contact: [280147440@qq.com](mailto:280147440@qq.com) (business / customization inquiries, usually replied within 1–2 business days)
+📮 Contact: [42292220@qq.com](mailto:42292220@qq.com) (business / customization inquiries, usually replied within 1–2 business days)
 
 ### Upstream Credits
 

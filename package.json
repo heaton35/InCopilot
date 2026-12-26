@@ -1,0 +1,67 @@
+{
+  "name": "incopilot",
+  "version": "1.0.8",
+  "description": "面试副驾 InCopilot - AI 实时面试辅助桌面应用 / AI-powered real-time interview copilot desktop app",
+  "main": "main.js",
+  "license": "MIT",
+  "author": "SIMPLEWAY 曦微",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heaton35/InCopilot.git"
+  },
+  "homepage": "https://github.com/heaton35/InCopilot#readme",
+  "bugs": "https://github.com/heaton35/InCopilot/issues",
+  "keywords": [
+    "interview",
+    "copilot",
+    "electron",
+    "ai",
+    "llm",
+    "asr",
+    "面试",
+    "求职"
+  ],
+  "scripts": {
+    "start": "electron .",
+    "build:native": "bash scripts/build-native.sh",
+    "dist:mac": "electron-builder --mac --x64",
+    "dist:win": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "35.7.5",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.simpleway.incopilot",
+    "productName": "面试副驾",
+    "mac": {
+      "icon": "build/icon.icns",
+      "category": "public.app-category.productivity",
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "identity": "-",
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        "nsis"
+      ]
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer.html",
+      "native/**",
+      "package.json"
+    ],
+    "electronDist": "node_modules/electron/dist",
+    "asarUnpack": [
+      "native/**",
+      "native/*"
+    ]
+  }
+}

@@ -8,6 +8,8 @@
 
 **AI-powered real-time interview copilot for your desktop**
 
+[![Website](https://img.shields.io/badge/官网-simplewaycreative.com-7c3aed)](https://www.simplewaycreative.com)
+[![Author](https://img.shields.io/badge/Author-黄杰%20%40heaton35-blue)](https://github.com/heaton35)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-macOS%2014.2%2B%20%7C%20Windows-lightgrey)](#)
 [![Electron](https://img.shields.io/badge/Electron-35-47848F?logo=electron)](#)
@@ -108,6 +110,33 @@ InCopilot/
 
 欢迎 Issue、PR 与建议！请先阅读 [贡献指南 CONTRIBUTING.md](CONTRIBUTING.md) 与 [行为准则](CODE_OF_CONDUCT.md)。安全问题请按 [SECURITY.md](SECURITY.md) 私下报告。
 
+## 👨‍💻 关于作者 · About Me
+
+**黄杰（[@heaton35](https://github.com/heaton35)）** · 独立 AI 应用开发者 · SIMPLEWAY 曦微主理人
+
+> 从实业到 AI：做人机共治的实用派 AI 应用开发者
+
+- 🏭 **背景**：氢能新能源产业 + A 股实盘投资跨界进入 AI 应用开发，主张「人机共治、真实可用」
+- 🛠️ **技能**：Electron / Node.js 桌面应用、macOS 原生开发（Core Audio）、LLM/ASR 工程集成、零依赖可自托管架构、AI 内容工业化
+- 🚀 **代表项目**：
+  - [面试副驾 InCopilot](https://github.com/heaton35/InCopilot) — AI 实时面试辅助桌面应用（macOS 系统音频只读捕获 + LLM 实时答题）
+  - 智研交易工作站 — 零依赖单文件 HTML + Node 后端的 A 股投研终端，可自托管到家庭 NAS
+  - AI 漫剧《加班》与虚拟人 IP — 一次孵化、多端变现的内容工业化实践
+
+### 🌐 访问我的官网
+
+**👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — 更多实用 AI 工具、项目案例与开发手记，都在这里持续更新。如果这个项目对你有帮助，欢迎 Star ⭐ 并到官网逛逛～
+
+### 📮 联系我
+
+- 邮箱：[280147440@qq.com](mailto:280147440@qq.com)
+- GitHub：[@heaton35](https://github.com/heaton35)
+- 商务合作 / 项目交流：邮件标题注明来意即可，一般 1-2 个工作日内回复
+
+---
+
+© 2026 SIMPLEWAY 曦微 · [陕ICP备19021088号](https://beian.miit.gov.cn/) · 保留所有权利（代码部分按 MIT 许可证授权）
+
 ### 许可证
 
 [MIT License](LICENSE) © 2026 SIMPLEWAY 曦微
@@ -175,6 +204,33 @@ This tool is intended to help candidates **prepare and practice**. Use it in com
 ### Contributing
 
 Issues and PRs are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues privately per [SECURITY.md](SECURITY.md).
+
+## 👨‍💻 About the Author
+
+**Huang Jie ([@heaton35](https://github.com/heaton35))** · Independent AI App Developer · Founder of SIMPLEWAY
+
+> From industry to AI: building practical, human-AI co-governed applications.
+
+- 🏭 **Background**: Crossed over from the hydrogen energy industry and A-share trading into AI application development
+- 🛠️ **Skills**: Electron/Node.js desktop apps, macOS native development (Core Audio), LLM/ASR engineering integration, zero-dependency self-hostable architecture, AI content industrialization
+- 🚀 **Featured Projects**:
+  - [InCopilot](https://github.com/heaton35/InCopilot) — AI-powered real-time interview copilot (read-only macOS system audio capture + live LLM answers)
+  - ZhiYan Trading Workstation — a zero-dependency single-file A-share research terminal, self-hostable on a home NAS
+  - AI comic-drama "Overtime" & virtual human IPs — industrialized AI content production
+
+### 🌐 Visit My Website
+
+**👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — More practical AI tools, project showcases and dev notes. If this project helps you, a Star ⭐ means a lot!
+
+### 📮 Contact
+
+- Email: [280147440@qq.com](mailto:280147440@qq.com)
+- GitHub: [@heaton35](https://github.com/heaton35)
+- Business inquiries: please state your purpose in the subject line; I usually reply within 1–2 business days
+
+---
+
+© 2026 SIMPLEWAY. All rights reserved (code licensed under MIT).
 
 ### License
 

@@ -110,28 +110,24 @@ InCopilot/
 
 欢迎 Issue、PR 与建议！请先阅读 [贡献指南 CONTRIBUTING.md](CONTRIBUTING.md) 与 [行为准则](CODE_OF_CONDUCT.md)。安全问题请按 [SECURITY.md](SECURITY.md) 私下报告。
 
-## 👨‍💻 关于作者 · About Me
+## 👨‍💻 作者与官网
 
-**黄杰（[@heaton35](https://github.com/heaton35)）** · 独立 AI 应用开发者 · SIMPLEWAY 曦微主理人
+**黄杰（[@heaton35](https://github.com/heaton35)）** · 独立 AI 应用开发者 · SIMPLEWAY 曦微
 
-> 从实业到 AI：做人机共治的实用派 AI 应用开发者
+**👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — 更多作品、项目案例与开发手记；也欢迎到 [GitHub 个人主页](https://github.com/heaton35) 了解我。如果这个项目对你有帮助，欢迎 Star ⭐ 并到官网逛逛～
 
-- 🏭 **背景**：从传统行业一线跨界进入 AI 应用开发，专注把真实业务场景打磨成普通人随手可用的 AI 工具，主张「人机共治、真实可用」
-- 🛠️ **技能**：Electron / Node.js 桌面应用、macOS 原生开发（Core Audio）、React 前端工程化、LLM/ASR 集成、零依赖可自托管架构、AI 内容工业化
-- 🚀 **代表项目**：
-  - [面试副驾 InCopilot](https://github.com/heaton35/InCopilot) — AI 实时面试辅助桌面应用（macOS 系统音频只读捕获 + LLM 实时答题）
-  - 物流运营分析系统 — 纯前端 React SPA 的物流运营测算与可视化分析工具（ECharts + 方案库管理），Cloudflare Pages 一键部署
-  - AI 漫剧《加班》与虚拟人 IP — 一次孵化、多端变现的内容工业化实践
+📮 联系：[280147440@qq.com](mailto:280147440@qq.com)（商务合作 / 定制交流，一般 1-2 个工作日回复）
 
-### 🌐 访问我的官网
+### 上游来源与致谢
 
-**👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — 更多实用 AI 工具、项目案例与开发手记，都在这里持续更新。如果这个项目对你有帮助，欢迎 Star ⭐ 并到官网逛逛～
+本项目遵循「标注上游来源」原则：
 
-### 📮 联系我
-
-- 邮箱：[280147440@qq.com](mailto:280147440@qq.com)
-- GitHub：[@heaton35](https://github.com/heaton35)
-- 商务合作 / 项目交流：邮件标题注明来意即可，一般 1-2 个工作日内回复
+| 上游 | 许可 | 说明 |
+| --- | --- | --- |
+| [Electron](https://github.com/electron/electron) | MIT | 桌面应用运行时 |
+| [insidegui/AudioCap](https://github.com/insidegui/AudioCap) | MIT | macOS Core Audio Process Tap 音频捕获方案参考 |
+| Node.js / macOS Core Audio | MIT / Apple 系统框架 | 本地服务与系统音频能力 |
+| OpenAI 兼容 `/chat/completions`、`/audio/transcriptions` 接口 | 用户自配服务 | LLM 与 ASR 能力，密钥不入库 |
 
 ---
 
@@ -139,9 +135,7 @@ InCopilot/
 
 ### 许可证
 
-[MIT License](LICENSE) © 2026 SIMPLEWAY 曦微
-
-> 致谢：原生音频捕获方案参考 [insidegui/AudioCap](https://github.com/insidegui/AudioCap)（MIT）。
+[MIT License](LICENSE) © 2026 SIMPLEWAY 曦微（无 GPL 系上游依赖，故未受 copyleft 传染）
 
 ---
 
@@ -205,28 +199,17 @@ This tool is intended to help candidates **prepare and practice**. Use it in com
 
 Issues and PRs are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues privately per [SECURITY.md](SECURITY.md).
 
-## 👨‍💻 About the Author
+## 👨‍💻 Author & Website
 
-**Huang Jie ([@heaton35](https://github.com/heaton35))** · Independent AI App Developer · Founder of SIMPLEWAY
+**Huang Jie ([@heaton35](https://github.com/heaton35))** · Independent AI App Developer · SIMPLEWAY
 
-> From industry to AI: building practical, human-AI co-governed applications.
+**👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — More projects, showcases and dev notes; see also my [GitHub profile](https://github.com/heaton35). If this project helps you, a Star ⭐ means a lot!
 
-- 🏭 **Background**: Crossed over from traditional industry into AI application development, focused on turning real business scenarios into AI tools anyone can use
-- 🛠️ **Skills**: Electron/Node.js desktop apps, macOS native development (Core Audio), React front-end engineering, LLM/ASR integration, zero-dependency self-hostable architecture, AI content industrialization
-- 🚀 **Featured Projects**:
-  - [InCopilot](https://github.com/heaton35/InCopilot) — AI-powered real-time interview copilot (read-only macOS system audio capture + live LLM answers)
-  - Logistics Operations Analysis System — a pure front-end React SPA for logistics cost modeling & visual analytics (ECharts + scenario library), one-click deploy on Cloudflare Pages
-  - AI comic-drama "Overtime" & virtual human IPs — industrialized AI content production
+📮 Contact: [280147440@qq.com](mailto:280147440@qq.com) (business / customization inquiries, usually replied within 1–2 business days)
 
-### 🌐 Visit My Website
+### Upstream Credits
 
-**👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — More practical AI tools, project showcases and dev notes. If this project helps you, a Star ⭐ means a lot!
-
-### 📮 Contact
-
-- Email: [280147440@qq.com](mailto:280147440@qq.com)
-- GitHub: [@heaton35](https://github.com/heaton35)
-- Business inquiries: please state your purpose in the subject line; I usually reply within 1–2 business days
+All upstream sources (Electron MIT, insidegui/AudioCap MIT, Node.js, user-configured LLM/ASR endpoints) are credited in the [中文上游来源表](#上游来源与致谢). No GPL-family upstream dependencies; the project is MIT-licensed.
 
 ---
 
@@ -235,5 +218,3 @@ Issues and PRs are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and o
 ### License
 
 [MIT](LICENSE) © 2026 SIMPLEWAY 曦微
-
-> Acknowledgement: the native audio capture approach is inspired by [insidegui/AudioCap](https://github.com/insidegui/AudioCap) (MIT).

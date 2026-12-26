@@ -9,7 +9,7 @@
 **AI-powered real-time interview copilot for your desktop**
 
 [![Website](https://img.shields.io/badge/官网-simplewaycreative.com-7c3aed)](https://www.simplewaycreative.com)
-[![Author](https://img.shields.io/badge/Author-%E6%9D%B0%E5%93%A5AI%E6%95%A3%E4%BF%AE-blue)](https://github.com/heaton35)
+[![Author](https://img.shields.io/badge/Author-AI%E6%95%A3%E4%BF%AE%E6%9D%B0%E5%93%A5-blue)](https://github.com/heaton35)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-macOS%2014.2%2B%20%7C%20Windows-lightgrey)](#)
 [![Electron](https://img.shields.io/badge/Electron-35-47848F?logo=electron)](#)
@@ -112,7 +112,7 @@ InCopilot/
 
 ## 👨‍💻 作者与官网
 
-**杰哥AI散修（[@heaton35](https://github.com/heaton35)）** · 独立 AI 应用开发者 · SIMPLEWAY 曦微
+**AI散修杰哥（[@heaton35](https://github.com/heaton35)）** · 独立 AI 应用开发者 · SIMPLEWAY 曦微
 
 **👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — 更多作品、项目案例与开发手记；也欢迎到 [GitHub 个人主页](https://github.com/heaton35) 了解我。如果这个项目对你有帮助，欢迎 Star ⭐ 并到官网逛逛～
 
@@ -201,7 +201,7 @@ Issues and PRs are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and o
 
 ## 👨‍💻 Author & Website
 
-**杰哥AI散修 ([@heaton35](https://github.com/heaton35))** · Independent AI App Developer · SIMPLEWAY
+**AI散修杰哥 ([@heaton35](https://github.com/heaton35))** · Independent AI App Developer · SIMPLEWAY
 
 **👉 [www.simplewaycreative.com](https://www.simplewaycreative.com)** — More projects, showcases and dev notes; see also my [GitHub profile](https://github.com/heaton35). If this project helps you, a Star ⭐ means a lot!
 

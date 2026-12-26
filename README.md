@@ -116,11 +116,11 @@ InCopilot/
 
 > 从实业到 AI：做人机共治的实用派 AI 应用开发者
 
-- 🏭 **背景**：氢能新能源产业 + A 股实盘投资跨界进入 AI 应用开发，主张「人机共治、真实可用」
-- 🛠️ **技能**：Electron / Node.js 桌面应用、macOS 原生开发（Core Audio）、LLM/ASR 工程集成、零依赖可自托管架构、AI 内容工业化
+- 🏭 **背景**：从传统行业一线跨界进入 AI 应用开发，专注把真实业务场景打磨成普通人随手可用的 AI 工具，主张「人机共治、真实可用」
+- 🛠️ **技能**：Electron / Node.js 桌面应用、macOS 原生开发（Core Audio）、React 前端工程化、LLM/ASR 集成、零依赖可自托管架构、AI 内容工业化
 - 🚀 **代表项目**：
   - [面试副驾 InCopilot](https://github.com/heaton35/InCopilot) — AI 实时面试辅助桌面应用（macOS 系统音频只读捕获 + LLM 实时答题）
-  - 智研交易工作站 — 零依赖单文件 HTML + Node 后端的 A 股投研终端，可自托管到家庭 NAS
+  - 物流运营分析系统 — 纯前端 React SPA 的物流运营测算与可视化分析工具（ECharts + 方案库管理），Cloudflare Pages 一键部署
   - AI 漫剧《加班》与虚拟人 IP — 一次孵化、多端变现的内容工业化实践
 
 ### 🌐 访问我的官网
@@ -211,11 +211,11 @@ Issues and PRs are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and o
 
 > From industry to AI: building practical, human-AI co-governed applications.
 
-- 🏭 **Background**: Crossed over from the hydrogen energy industry and A-share trading into AI application development
-- 🛠️ **Skills**: Electron/Node.js desktop apps, macOS native development (Core Audio), LLM/ASR engineering integration, zero-dependency self-hostable architecture, AI content industrialization
+- 🏭 **Background**: Crossed over from traditional industry into AI application development, focused on turning real business scenarios into AI tools anyone can use
+- 🛠️ **Skills**: Electron/Node.js desktop apps, macOS native development (Core Audio), React front-end engineering, LLM/ASR integration, zero-dependency self-hostable architecture, AI content industrialization
 - 🚀 **Featured Projects**:
   - [InCopilot](https://github.com/heaton35/InCopilot) — AI-powered real-time interview copilot (read-only macOS system audio capture + live LLM answers)
-  - ZhiYan Trading Workstation — a zero-dependency single-file A-share research terminal, self-hostable on a home NAS
+  - Logistics Operations Analysis System — a pure front-end React SPA for logistics cost modeling & visual analytics (ECharts + scenario library), one-click deploy on Cloudflare Pages
   - AI comic-drama "Overtime" & virtual human IPs — industrialized AI content production
 
 ### 🌐 Visit My Website
